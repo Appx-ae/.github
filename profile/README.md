@@ -9,7 +9,7 @@
   &nbsp;
   <a href="https://www.appx.ae/pricing"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/cta-pass-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/cta-pass-light.svg"><img alt="Appx Pass · $9/mo" src="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/cta-pass-dark.svg"></picture></a>
   &nbsp;
-  <a href="https://github.com/Appx-ae/relaydeck-releases/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/cta-relaydeck-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/cta-relaydeck-light.svg"><img alt="Download RelayDeck v1.1.0" src="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/cta-relaydeck-dark.svg"></picture></a>
+  <a href="https://github.com/Appx-ae/relaydeck-releases/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/cta-relaydeck-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/cta-relaydeck-light.svg"><img alt="Download RelayDeck v1.1.1" src="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/cta-relaydeck-dark.svg"></picture></a>
   &nbsp;
   <a href="https://www.appx.ae/account"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/cta-account-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/cta-account-light.svg"><img alt="Account Portal" src="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/cta-account-dark.svg"></picture></a>
 </p>
@@ -20,7 +20,7 @@
 
 <p align="center">
   <a href="https://www.appx.ae/apps/relaydeck">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/relaydeck-showcase-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/relaydeck-showcase-light.svg"><img alt="RelayDeck v1.1.0 Obsidian Liquid Glass desktop workspace" src="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/relaydeck-showcase-dark.svg" width="100%"></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/relaydeck-showcase-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/relaydeck-showcase-light.svg"><img alt="RelayDeck v1.1.1 Obsidian Liquid Glass desktop workspace" src="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/relaydeck-showcase-dark.svg" width="100%"></picture>
   </a>
 </p>
 
@@ -29,7 +29,7 @@
 ### Complete Appx Desktop Suite
 
 <p align="center">
-  <a href="https://www.appx.ae/apps/relaydeck"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-relaydeck-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-relaydeck-light.svg"><img alt="RelayDeck v1.1.0 — Multi-account desktop messaging workspace" src="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-relaydeck-dark.svg" width="49%"></picture></a>
+  <a href="https://www.appx.ae/apps/relaydeck"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-relaydeck-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-relaydeck-light.svg"><img alt="RelayDeck v1.1.1 — Multi-account desktop messaging workspace" src="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-relaydeck-dark.svg" width="49%"></picture></a>
   <a href="https://github.com/Appx-ae/tidydrop"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-tidydrop-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-tidydrop-light.svg"><img alt="TidyDrop v1.2.0 — Automated Downloads & file organizer" src="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-tidydrop-dark.svg" width="49%"></picture></a>
 </p>
 <p align="center">
