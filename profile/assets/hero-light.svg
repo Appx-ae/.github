@@ -67,7 +67,7 @@
         <animate attributeName="opacity" values="0.7;0" dur="2.2s" repeatCount="indefinite" />
       </circle>
       <circle cx="20" cy="15" r="4" fill="#059669" />
-      <text x="34" y="19.5" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">RelayDeck v1.0.0 Now Available</text>
+      <text x="34" y="19.5" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">RelayDeck v1.1.0 Now Available</text>
     </g>
 
     <!-- Geometric Appx Emblem + Wordmark -->
