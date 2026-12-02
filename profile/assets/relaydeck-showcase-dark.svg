@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="450" viewBox="0 0 1200 450" role="img" aria-label="RelayDeck v1.0.0 desktop workspace interface preview">
+  <defs>
+    <clipPath id="winClip">
+      <rect x="0" y="0" width="1200" height="450" rx="16" />
+    </clipPath>
+    <linearGradient id="rdGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+    <linearGradient id="winTopGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#winClip)">
+    <!-- Obsidian Desktop Window Base -->
+    <rect width="1200" height="450" fill="#090c14" />
+    <rect width="1200" height="42" fill="#0e1320" />
+    <rect x="100" y="0" width="1000" height="1.5" fill="url(#winTopGlow)" />
+    <line x1="0" y1="42" x2="1200" y2="42" stroke="#1e293b" stroke-width="1" />
+
+    <!-- macOS Traffic Lights -->
+    <circle cx="22" cy="21" r="5.5" fill="#ff5f57" />
+    <circle cx="40" cy="21" r="5.5" fill="#febc2e" />
+    <circle cx="58" cy="21" r="5.5" fill="#28c840" />
+
+    <!-- Window Title + Version Pill -->
+    <text x="86" y="25.5" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">RelayDeck</text>
+    <rect x="160" y="11" width="56" height="20" rx="10" fill="#0c2638" stroke="#0284c7" stroke-width="1" />
+    <text x="188" y="24.5" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600">v1.0.0</text>
+
+    <!-- Top Status Bar Pills -->
+    <rect x="782" y="9" width="118" height="24" rx="12" fill="#161f31" stroke="#28354d" stroke-width="1" />
+    <text x="841" y="24.5" text-anchor="middle" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Split View: On</text>
+
+    <rect x="910" y="9" width="126" height="24" rx="12" fill="#0b2922" stroke="#10b981" stroke-opacity="0.45" stroke-width="1" />
+    <text x="973" y="24.5" text-anchor="middle" fill="#34d399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Privacy Shield</text>
+
+    <rect x="1046" y="9" width="136" height="24" rx="12" fill="#1b1c3c" stroke="#6366f1" stroke-opacity="0.55" stroke-width="1" />
+    <text x="1114" y="24.5" text-anchor="middle" fill="#a5b4fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">Appx Pass · Pro</text>
+
+    <!-- Left Account Rail -->
+    <rect x="0" y="42" width="234" height="408" fill="#0d121d" />
+    <line x1="234" y1="42" x2="234" y2="450" stroke="#1e293b" stroke-width="1" />
+    <text x="18" y="70" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.8">WORKSPACES</text>
+
+    <!-- Account 1 -->
+    <rect x="12" y="82" width="210" height="48" rx="10" fill="#0f2336" stroke="#0284c7" stroke-opacity="0.6" stroke-width="1" />
+    <circle cx="34" cy="106" r="12" fill="#0c2c1d" stroke="#22c55e" stroke-width="1.5" />
+    <text x="34" y="110" text-anchor="middle" fill="#4ade80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700">W</text>
+    <text x="56" y="102" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">WhatsApp Business</text>
+    <text x="56" y="118" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Active · Pane Left</text>
+    <rect x="192" y="96" width="20" height="19" rx="9.5" fill="#38bdf8" />
+    <text x="202" y="109" text-anchor="middle" fill="#090b10" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700">3</text>
+
+    <!-- Account 2 -->
+    <rect x="12" y="138" width="210" height="48" rx="10" fill="#171b33" stroke="#6366f1" stroke-opacity="0.5" stroke-width="1" />
+    <circle cx="34" cy="162" r="12" fill="#0c2438" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="34" y="166" text-anchor="middle" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700">T</text>
+    <text x="56" y="158" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Telegram Studio</text>
+    <text x="56" y="174" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Active · Pane Right</text>
+
+    <!-- Account 3 -->
+    <rect x="12" y="194" width="210" height="44" rx="10" fill="#121826" />
+    <circle cx="34" cy="216" r="11.5" fill="#0c2a21" stroke="#10b981" stroke-width="1.5" />
+    <text x="34" y="220" text-anchor="middle" fill="#34d399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700">W</text>
+    <text x="56" y="213" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">WhatsApp Personal</text>
+    <text x="56" y="228" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">Focus Schedule: 18:00</text>
+
+    <!-- Account 4 -->
+    <rect x="12" y="246" width="210" height="44" rx="10" fill="#121826" />
+    <circle cx="34" cy="268" r="11.5" fill="#231634" stroke="#a855f7" stroke-width="1.5" />
+    <text x="34" y="272" text-anchor="middle" fill="#c084fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700">S</text>
+    <text x="56" y="265" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Slack Engineering</text>
+    <text x="56" y="280" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">Isolated partition</text>
+
+    <!-- Account 5 -->
+    <rect x="12" y="298" width="210" height="44" rx="10" fill="#121826" />
+    <circle cx="34" cy="320" r="11.5" fill="#1a1d3d" stroke="#818cf8" stroke-width="1.5" />
+    <text x="34" y="324" text-anchor="middle" fill="#818cf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700">D</text>
+    <text x="56" y="317" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Discord Community</text>
+    <text x="56" y="332" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">Per-account proxy</text>
+
+    <!-- Sidebar Footer -->
+    <rect x="12" y="390" width="210" height="44" rx="10" fill="#121928" stroke="#1e293b" stroke-width="1" />
+    <circle cx="30" cy="412" r="4.5" fill="#34d399" />
+    <text x="44" y="409" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">Ed25519 Verified</text>
+    <text x="44" y="424" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">100% Local · Touch ID Lock</text>
+
+    <!-- Split Pane Left -->
+    <rect x="250" y="58" width="460" height="376" rx="12" fill="#101624" stroke="#1e293b" stroke-width="1" />
+    <rect x="250" y="58" width="460" height="46" rx="12" fill="#141b2c" />
+    <line x1="250" y1="104" x2="710" y2="104" stroke="#1e293b" stroke-width="1" />
+    <text x="270" y="86" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">WhatsApp Business · Client Orders</text>
+    <rect x="618" y="70" width="74" height="22" rx="11" fill="#0d2c1e" />
+    <text x="655" y="84.5" text-anchor="middle" fill="#4ade80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600">Online</text>
+
+    <rect x="270" y="124" width="290" height="52" rx="12" fill="#1c2436" />
+    <text x="286" y="146" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Can you send the invoice and delivery ETA?</text>
+    <text x="286" y="164" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">10:41 AM</text>
+
+    <rect x="384" y="190" width="306" height="54" rx="12" fill="#1d4ed8" />
+    <text x="400" y="213" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Sent via Quick-Reply /eta — arriving at 3:00 PM.</text>
+    <text x="400" y="232" fill="#bfdbfe" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">10:42 AM · Delivered</text>
+
+    <rect x="270" y="258" width="248" height="44" rx="12" fill="#1c2436" />
+    <text x="286" y="284" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Confirmed, thank you so much.</text>
+
+    <rect x="268" y="372" width="424" height="44" rx="10" fill="#141c2d" stroke="#243047" stroke-width="1" />
+    <text x="286" y="398" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Type a message or /snippet...</text>
+
+    <!-- Split Pane Right -->
+    <rect x="726" y="58" width="458" height="376" rx="12" fill="#101624" stroke="#1e293b" stroke-width="1" />
+    <rect x="726" y="58" width="458" height="46" rx="12" fill="#141b2c" />
+    <line x1="726" y1="104" x2="1184" y2="104" stroke="#1e293b" stroke-width="1" />
+    <text x="746" y="86" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Telegram Studio · Release Ops</text>
+    <rect x="1072" y="70" width="94" height="22" rx="11" fill="#0d2638" />
+    <text x="1119" y="84.5" text-anchor="middle" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600">Split Locked</text>
+
+    <rect x="746" y="124" width="318" height="52" rx="12" fill="#1c2436" />
+    <text x="762" y="146" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">RelayDeck v1.0.0 checksums verified on macOS.</text>
+    <text x="762" y="164" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">10:44 AM</text>
+
+    <rect x="832" y="190" width="332" height="52" rx="12" fill="url(#rdGrad)" />
+    <text x="848" y="213" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Publishing Windows &amp; Apple Silicon DMGs now.</text>
+    <text x="848" y="231" fill="#e0f2fe" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">10:45 AM · Seen</text>
+
+    <!-- Quick-Reply Popover -->
+    <rect x="746" y="266" width="418" height="86" rx="11" fill="#0d1525" stroke="#0284c7" stroke-opacity="0.55" stroke-width="1.2" />
+    <text x="764" y="290" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.6">QUICK-REPLY SNIPPETS</text>
+    <text x="764" y="313" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12">/eta    Order scheduled for same-day dispatch</text>
+    <text x="764" y="335" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12">/link   Download at https://www.appx.ae</text>
+
+    <rect x="744" y="372" width="422" height="44" rx="10" fill="#141c2d" stroke="#243047" stroke-width="1" />
+    <text x="762" y="398" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Reply in Telegram Studio...</text>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="448.5" rx="15.5" fill="none" stroke="#2b3548" stroke-width="1.5" />
+</svg>

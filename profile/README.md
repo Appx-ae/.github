@@ -1,42 +1,58 @@
-<div align="center">
+<p align="center">
+  <a href="https://www.appx.ae">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/hero-light.svg"><img alt="Appx — Fast, local-first desktop software for macOS and Windows" src="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/hero-dark.svg" width="100%"></picture>
+  </a>
+</p>
 
-# Appx
+<p align="center">
+  <a href="https://www.appx.ae"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/cta-website-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/cta-website-light.svg"><img alt="Explore appx.ae" src="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/cta-website-dark.svg"></picture></a>
+  &nbsp;
+  <a href="https://www.appx.ae/pricing"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/cta-pass-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/cta-pass-light.svg"><img alt="Appx Pass · $9/mo" src="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/cta-pass-dark.svg"></picture></a>
+  &nbsp;
+  <a href="https://github.com/Appx-ae/relaydeck-releases/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/cta-relaydeck-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/cta-relaydeck-light.svg"><img alt="Download RelayDeck v1.0.0" src="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/cta-relaydeck-dark.svg"></picture></a>
+  &nbsp;
+  <a href="https://www.appx.ae/account"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/cta-account-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/cta-account-light.svg"><img alt="Account Portal" src="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/cta-account-dark.svg"></picture></a>
+</p>
 
-**Fast, local-first desktop software crafted for macOS and Windows — one account, one pass, zero cloud clutter.**
+<br />
 
-[![Website](https://img.shields.io/badge/website-appx.ae-0284c7)](https://www.appx.ae)
-[![Pricing](https://img.shields.io/badge/Appx%20Pass-%249%2Fmo%20%C2%B7%20%2479%2Fyr-2563eb)](https://www.appx.ae/pricing)
-[![macOS](https://img.shields.io/badge/Mac-Apple%20Silicon%20%26%20Intel-111827?logo=apple&logoColor=white)](https://www.appx.ae)
-[![Windows](https://img.shields.io/badge/PC-Windows%2010%2F11%2064--bit-1d4ed8)](https://www.appx.ae)
-[![RelayDeck](https://img.shields.io/github/v/release/walidriachy/relaydeck-releases?label=RelayDeck&color=ea580c)](https://www.appx.ae/apps/relaydeck)
+### Flagship Preview · RelayDeck
 
-[**Website**](https://www.appx.ae) · [**Pricing & Appx Pass**](https://www.appx.ae/pricing) · [**RelayDeck**](https://www.appx.ae/apps/relaydeck) · [**Account Portal**](https://www.appx.ae/account) · [**Security**](./SECURITY.md)
+<p align="center">
+  <a href="https://www.appx.ae/apps/relaydeck">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/relaydeck-showcase-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/relaydeck-showcase-light.svg"><img alt="RelayDeck v1.0.0 Obsidian Liquid Glass desktop workspace" src="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/relaydeck-showcase-dark.svg" width="100%"></picture>
+  </a>
+</p>
 
-</div>
+<br />
 
----
+### Complete Appx Desktop Suite
 
-### Desktop Software Suite
+<p align="center">
+  <a href="https://www.appx.ae/apps/relaydeck"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-relaydeck-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-relaydeck-light.svg"><img alt="RelayDeck v1.0.0 — Multi-account desktop messaging workspace" src="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-relaydeck-dark.svg" width="49%"></picture></a>
+  <a href="https://github.com/Appx-ae/tidydrop"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-tidydrop-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-tidydrop-light.svg"><img alt="TidyDrop v1.1.3 — Automated Downloads & file organizer" src="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-tidydrop-dark.svg" width="49%"></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Appx-ae/pc-gpu-bridge"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-pcbridge-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-pcbridge-light.svg"><img alt="PC Bridge v0.1.10 — Mac to Windows PC LAN GPU offload" src="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-pcbridge-dark.svg" width="49%"></picture></a>
+  <a href="https://github.com/Appx-ae/shelf"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-shelf-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-shelf-light.svg"><img alt="Shelf v1.4.0 — AI bookmark, Notion & YouTube vault" src="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-shelf-dark.svg" width="49%"></picture></a>
+</p>
 
-| App | What It Does | Platforms | Plans | Links |
-|---|---|---|---|---|
-| **RelayDeck** | Multi-account desktop messaging workspace for Personal & Business WhatsApp, Telegram, Slack, Discord, and Web Apps with Split View, Privacy Shield, Focus Schedules, and Touch ID Lock | macOS (Apple Silicon & Intel) · Windows 64-bit | Free (2 accounts) · Pro · Appx Pass | [Product Page](https://www.appx.ae/apps/relaydeck) · [Releases](https://github.com/walidriachy/relaydeck-releases/releases/latest) |
-| **TidyDrop** | Fast, local-first automated file & Downloads organizer | macOS · Windows | Free | [Releases](https://github.com/walidriachy/tidydrop/releases/latest) |
-| **PC Bridge** | Send heavy workstation workloads from Mac to your Windows PC's GPU & RAM over LAN | macOS · Windows | Free | [Releases](https://github.com/walidriachy/pc-gpu-bridge/releases/latest) |
+<br />
 
----
+<details>
+<summary><strong>Security, Ed25519 Offline Licensing &amp; Verified Checksums</strong></summary>
 
-### Built Around Speed, Privacy & Offline Reliability
+<br />
 
-- **Local-First Architecture:** Sessions, workspaces, and files stay strictly on your own machine — zero third-party message proxying.
-- **One Account, Every App:** Unlock individual apps or get **Appx All-Access Pass** (`$9/mo` or `$79/yr`) for every current and future paid Appx app across up to 3 devices.
-- **Cryptographic Offline Licensing:** Desktop activations use **Ed25519** signed entitlement tokens with a 14-day offline grace window and automatic in-place updates.
-- **Verified Downloads:** Official releases publish `SHA256SUMS.txt` checksums and ship with locked binary tamper protections.
+- **Local-First Architecture:** Sessions, workspaces, rules, and files stay strictly on your own machine with zero third-party message proxying.
+- **One Account, Every App:** Unlock individual apps or get **Appx All-Access Pass** (`$9/mo` or `$79/yr`) across every paid Appx desktop app on up to 3 devices.
+- **Cryptographic Offline Licensing:** Desktop activations use hardcoded **Ed25519 (`EdDSA`)** signed tokens issued by `https://www.appx.ae` with a **14-day offline grace window** and automatic rolling refresh.
+- **Verified Releases:** Official builds publish `SHA256SUMS.txt` checksums and ship with locked binary tamper protections. See [SECURITY.md](https://github.com/Appx-ae/.github/blob/main/SECURITY.md) for responsible disclosure.
 
----
+</details>
 
-<div align="center">
+<br />
 
-Copyright (c) 2026 **Appx** (`appx.ae`). All Rights Reserved.
-
-</div>
+<p align="center">
+  <sub>Copyright (c) 2026 <strong>Appx</strong> (<a href="https://www.appx.ae">appx.ae</a>). All Rights Reserved. · <a href="https://github.com/Appx-ae/.github/blob/main/SECURITY.md">Security</a> · <a href="https://github.com/Appx-ae/.github/blob/main/CODE_OF_CONDUCT.md">Code of Conduct</a></sub>
+</p>
