@@ -36,6 +36,9 @@
   <a href="https://github.com/Appx-ae/pc-gpu-bridge"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-pcbridge-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-pcbridge-light.svg"><img alt="PC Bridge v0.1.10 — Mac to Windows PC LAN GPU offload" src="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-pcbridge-dark.svg" width="49%"></picture></a>
   <a href="https://github.com/Appx-ae/shelf"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-shelf-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-shelf-light.svg"><img alt="Shelf v1.4.0 — AI bookmark, Notion & YouTube vault" src="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-shelf-dark.svg" width="49%"></picture></a>
 </p>
+<p align="center">
+  <a href="https://www.appx.ae/apps/capturedeck"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-capturedeck-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-capturedeck-light.svg"><img alt="CaptureDeck: screenshots and screen recording" src="https://raw.githubusercontent.com/Appx-ae/.github/main/profile/assets/card-capturedeck-dark.svg" width="49%"></picture></a>
+</p>
 
 <br />
 
